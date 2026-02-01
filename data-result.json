@@ -1,0 +1,17 @@
+[
+    {
+        "deviceId": "sensor-A",
+        "timestamp": 1704103200000,
+        "temperature": 22.5
+    },
+    {
+        "deviceId": "sensor-B",
+        "timestamp": 1704103260000,
+        "temperature": 23.1
+    },
+    {
+        "deviceId": "sensor-C",
+        "timestamp": 1704103260000,
+        "temperature": 21.9
+    }
+]
